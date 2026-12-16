@@ -1,5 +1,9 @@
 # QA Studio MCP Server
 
+<div align="center">
+  <img src="docs/qa-logo.svg" alt="QA Studio Logo" width="300">
+</div>
+
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 
 MCP (Model Context Protocol) server for QA Studio - interact with your test management platform directly from Claude.
