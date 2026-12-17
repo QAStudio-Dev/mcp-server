@@ -1,0 +1,17 @@
+# Policy for QA Studio Review on the MCP server package.
+ignore:
+  - "dist/**"
+  - "coverage/**"
+  - "**/*.lock"
+  - "**/package-lock.json"
+guidance: |
+  MCP tools: register with server.registerTool(name, { description, inputSchema }, handler).
+  inputSchema is an object of Zod schemas with .describe(), not a wrapping z.object().
+  On handler failure return { content: [{ type: 'text', text }], isError: true }; use type: 'text' as const.
+  Authenticate to QA Studio with X-API-Key from QA_STUDIO_API_KEY; Studio also accepts Bearer — do not break current X-API-Key clients.
+  Never log API keys. Encode query parameters with encodeURIComponent.
+  Do not write MCP protocol logs to stdout (stdio transport); use stderr for diagnostics.
+  New tools must be documented in README.md and CLAUDE.md.
+  Keep URL construction and payload shapes compatible with Studio public API and the Playwright reporters.
+minSeverity: medium
+maxComments: 5
