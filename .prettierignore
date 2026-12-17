@@ -2,3 +2,6 @@ node_modules/
 dist/
 *.log
 .git/
+
+# QA Studio Review policy / learnings (avoid reformatting guidance)
+.qastudio/
